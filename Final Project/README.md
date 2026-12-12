@@ -47,16 +47,16 @@ The notebook reports macro precision, recall, F1, and one-vs-rest ROC AUC for th
 
 ## Running the Notebook
 
-Clone or download the repository and open `DSCI552_Final_Project.ipynb` from the repository root. The notebook uses TensorFlow/Keras, NumPy, pandas, Matplotlib, Pillow, and scikit-learn.
+The course-provided dataset is not included in this repository. To rerun the notebook, use the original dataset provided for DSCI 552 and preserve its folder and file names.
 
-Set `DATA_DIR` in the notebook's Setup section to the directory containing the original `seg_train/` and `seg_test/` folders. With the default setting,
+Open `DSCI552_Final_Project.ipynb` from the repository root. The notebook uses TensorFlow/Keras, NumPy, pandas, Matplotlib, Pillow, and scikit-learn.
+
+In the notebook's Setup section, set `DATA_DIR` to the directory that directly contains `seg_train/` and `seg_test/`. The default setting is:
 
 ```python
 DATA_DIR = Path("data")
 ```
 
-the notebook expects `data/seg_train/` and `data/seg_test/`. Keep the dataset's original class folders and file names.
+With this setting, the notebook expects `data/seg_train/` and `data/seg_test/`. If the dataset is stored elsewhere, update `DATA_DIR` to point to its existing location.
 
-Run the notebook from top to bottom to reproduce the results. The first run downloads the ImageNet weights as needed and generates feature caches, checkpoints, and training logs in `training_runs/`.
-
-The course dataset and generated training files are kept locally. The saved figures and results can be viewed directly in the executed notebook on GitHub.
+Run the notebook from top to bottom to reproduce the results. The notebook generates feature caches, checkpoints, and training logs in `training_runs/`. The saved figures and evaluation results are visible in the executed notebook on GitHub without downloading the dataset.
