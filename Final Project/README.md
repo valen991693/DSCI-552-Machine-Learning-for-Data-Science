@@ -49,7 +49,7 @@ The notebook reports macro precision, recall, F1, and one-vs-rest ROC AUC for th
 
 The course-provided dataset is not included in this repository. To rerun the notebook, use the original dataset provided for DSCI 552 and preserve its folder and file names.
 
-Open `DSCI552_Final_Project.ipynb` from the repository root. The notebook uses TensorFlow/Keras, NumPy, pandas, Matplotlib, Pillow, and scikit-learn.
+Open `Kim_Beomjun_Final_Project.ipynb` from the repository root. The notebook uses TensorFlow/Keras, NumPy, pandas, Matplotlib, Pillow, and scikit-learn.
 
 In the notebook's Setup section, set `DATA_DIR` to the directory that directly contains `seg_train/` and `seg_test/`. The default setting is:
 
