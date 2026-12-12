@@ -1,0 +1,6 @@
+/data/
+/seg_train/
+/seg_test/
+/training_runs/
+.ipynb_checkpoints/
+.DS_Store
