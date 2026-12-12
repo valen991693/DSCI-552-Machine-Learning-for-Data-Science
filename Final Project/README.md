@@ -6,7 +6,7 @@ The goal is to classify each photograph as **buildings, desert, forest, glacier,
 
 ## Contents
 
-- [`Kim_Beomjun_Final_Project.ipynb`](Kim_Beomjun_Final_Project.ipynb) — Executed notebook with data exploration, model training, error curves, and evaluation results
+- `Kim_Beomjun_Final_Project.ipynb` — Executed notebook with data exploration, model training, error curves, and evaluation results
 - `.gitignore` — Excludes the local dataset and generated training files from version control
 
 ## Dataset and Preprocessing
